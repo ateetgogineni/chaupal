@@ -29,8 +29,6 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. The site works offline after the first visit (service worker).
 
-Live: https://ateetgogineni.github.io/chaupal/
-
 ## Structure
 
 - `index.html`, `css/style.css`: page shell and styles
